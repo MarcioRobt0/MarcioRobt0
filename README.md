@@ -1,18 +1,27 @@
-# Olá, eu sou o Márcio Roberto Rodrigues! 👋
+# Olá! Eu sou o [Seu Nome]
 
-Sou Desenvolvedor de Software, atualmente cursando Sistemas de Informação. Tenho forte interesse em modelagem de sistemas estruturados e na tradução de regras de negócio complexas para código limpo.
+Desenvolvedor Full Stack e acadêmico de Sistemas de Informação (UFPI).
 
-### 💻 O que eu faço
-* 🎓 **Educação e Didática:** Tenho vivência na área de ensino, auxiliando alunos iniciantes a desenvolverem o raciocínio lógico e a construírem algoritmos base, o que aprimorou minha capacidade de explicar conceitos técnicos de forma clara.
-* ⚙️ **Desenvolvimento:** Construo sistemas focados em otimização, como o *TatuDoEstudado*, atuando em todo o ciclo de vida da aplicação.
-* 🎨 **Criatividade:** Também dedico tempo ao design gráfico e à geração e refinamento de animações digitais, unindo o pensamento lógico com a parte visual.
+### Tecnologias que uso no meu dia a dia
 
-### 🛠️ Tecnologias e Ferramentas
-* **Linguagens:** Python, JavaScript, PHP, C
-* **Banco de Dados:** PostgreSQL, MySQL
-* **Infraestrutura:** Docker, Docker Compose, Git, Linux (Ubuntu)
-* **Design & Modelagem:** UML, Figma, PyQt5
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" height="40" alt="Figma" />
+</p>
 
+---
 ### 📫 Como me encontrar
-* **LinkedIn:** [linkedin.com/in/marcio-rodrigues](https://www.linkedin.com/in/marcio-rodrigues-626b1428b/)
-* **E-mail:** marcio.rodriguesb01@gmail.com
+<p align="left">
+  <a href="https://www.linkedin.com/in/marcio-rodrigues-626b1428b/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="marcio.rodriguesb01@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+  <!-- <a href="https://seu-portfolio.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfólio-00E5FF?style=for-the-badge&logo=Web&logoColor=black" alt="Portfólio">
+  </a> -->
+</p>
