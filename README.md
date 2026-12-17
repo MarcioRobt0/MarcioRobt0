@@ -26,11 +26,14 @@ Estudante de **Sistemas de Informação na UFPI** e desenvolvedor Full Stack.
   <a href="https://www.linkedin.com/in/marcio-rodrigues-626b1428b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:marcio.rodriguesb01@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&to=marcio.rodriguesb01@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
+  <br>
+  📧 <code>marcio.rodriguesb01@gmail.com</code>
   <!-- Descomente quando o site do portfólio estiver no ar:
   <a href="https://SEU-PORTFOLIO" target="_blank">
     <img src="https://img.shields.io/badge/Portfólio-00E5FF?style=for-the-badge&logo=About.me&logoColor=black" alt="Portfólio">
   </a> -->
 </p>
+
